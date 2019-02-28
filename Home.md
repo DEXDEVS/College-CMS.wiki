@@ -11,10 +11,10 @@ The building block of this application are:
 7. SMS/Email Alert System
 8. Attendance Management System
 9. Online Web Portal for Students; Parents; Teachers
-10. Web Portal for Executive; Portraying Balance Sheet, (for individual, as well as, collective branches).
+10. Web Portal for Executive; Portraying Balance Sheet (for individual, as well as, collective branches).
 11. Mobile Application having limited features of this management system (Mostly Views).
 12. Accounting System
 13. Time Table Management
 14. Library Management
 15. Transportation Management
-16. 
+16. Examination Management
