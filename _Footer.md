@@ -1,1 +1,1 @@
-www.dexdevs.com
+Powered by: DEXDEVS (www.dexdevs.com)
