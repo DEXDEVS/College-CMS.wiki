@@ -1,4 +1,5 @@
-_This management system provides facility of SMS alert in diversified scenarios:_
+## _This management system provides facility of SMS alert in diversified scenarios:_
+
 **SMS will be generated in following scenarios:**
 
 ## Students
