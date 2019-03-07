@@ -1,4 +1,10 @@
-## Web portal facilitates users in following domains:
+## Our Web-Portal facilitates users in following aspects:
+
+## Executive
+1. Can view balance sheet.
+2. Can view financial transactions.
+3. Can view academic progress report.
+4. Can view graphical representation of aforementioned domains.
 
 ## Parent
 1. Have the access to all the academic records of relevant student.
@@ -30,6 +36,3 @@
 4. Have access to course material.
 5. Can view his lecture schedule.
 6. Can take quiz and submit assignments.
-
-## Executive
-1. 
